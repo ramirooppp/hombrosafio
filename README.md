@@ -2,17 +2,17 @@
 
 ## Descargar el mod manualmente
 
-**Versión actual: 0.33.19**
+**Versión actual: 0.33.20**
 
-### [Descargar ZIP](https://github.com/ramirooppp/hombrosafio/releases/download/mod-v0.33.19/hombrosafio-0.33.19.zip)
+### [Descargar ZIP](https://github.com/ramirooppp/hombrosafio/releases/download/mod-v0.33.20/hombrosafio-0.33.20.zip)
 
-### [Descargar JAR](https://github.com/ramirooppp/hombrosafio/releases/download/mod-v0.33.19/hombrosafio-0.33.19.jar)
+### [Descargar JAR](https://github.com/ramirooppp/hombrosafio/releases/download/mod-v0.33.20/hombrosafio-0.33.20.jar)
 
-[Ver la página de la versión](https://github.com/ramirooppp/hombrosafio/releases/tag/mod-v0.33.19)
+[Ver la página de la versión](https://github.com/ramirooppp/hombrosafio/releases/tag/mod-v0.33.20)
 
 Si la descarga del JAR no empieza o se corta, probá el ZIP.
 
-1. Descomprimí el ZIP y copiá `hombrosafio-0.33.19.jar` a la carpeta `mods` de tu instalación.
+1. Descomprimí el ZIP y copiá `hombrosafio-0.33.20.jar` a la carpeta `mods` de tu instalación.
 2. Retirá el `hombrosafio-0.32.xx.jar` anterior para no tener dos versiones. Conservá los demás mods del pack.
 3. No pongas el ZIP dentro de `mods`: usá el JAR que contiene.
 
@@ -30,4 +30,4 @@ Servidor: **nodousa.xalfax.online:25611**
 
 ## Cambios de esta versión
 
-Correcciones y mejoras generales. Cierren y vuelvan a abrir el juego desde el launcher para actualizar.
+Correcciones y mejoras generales: nuevo evento `/gulag bingo` con lobby de espera y renovación de la interfaz del Gulag y Bingo. Cierren y vuelvan a abrir el juego desde el launcher para actualizar.
