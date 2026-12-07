@@ -1,6 +1,6 @@
 {
   "pack_name": "Hombrosafio 4",
-  "pack_version": "0.33.20",
+  "pack_version": "0.33.22",
   "game_version": "26.3",
   "loader_version": "0.19.5",
   "server_ip": "nodousa.xalfax.online:25611",
@@ -35,10 +35,10 @@
       "required": true
     },
     {
-      "name": "hombrosafio-0.33.20.jar",
-      "sha1": "319c6cb8ab91c2c2b300d1357ae63129fda672bf",
-      "size": 50604458,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/hombrosafio-0.33.20.jar?sha1=319c6cb8ab91c2c2b300d1357ae63129fda672bf",
+      "name": "hombrosafio-0.33.22.jar",
+      "sha1": "47ec8e1b03e051523e6976b4c22fcb032a211cb7",
+      "size": 51237632,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/hombrosafio-0.33.22.jar?sha1=47ec8e1b03e051523e6976b4c22fcb032a211cb7",
       "required": true
     },
     {
@@ -95,6 +95,27 @@
       "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
       "size": 1125377,
       "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar?sha1=e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+      "required": true
+    },
+    {
+      "name": "waterframes-FABRIC-mc26.3-v3.0.0-alpha.2.jar",
+      "sha1": "2c4fc768923acf38b21539bbf42ba75125d3348c",
+      "size": 583407,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/waterframes-FABRIC-mc26.3-v3.0.0-alpha.2.jar?sha1=2c4fc768923acf38b21539bbf42ba75125d3348c",
+      "required": true
+    },
+    {
+      "name": "watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "required": true
+    },
+    {
+      "name": "watermedia_binaries-3.0.4.jar",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
       "required": true
     }
   ]
