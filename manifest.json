@@ -1,6 +1,6 @@
 {
   "pack_name": "Hombrosafio 4",
-  "pack_version": "0.33.21",
+  "pack_version": "0.33.22",
   "game_version": "26.3",
   "loader_version": "0.19.5",
   "server_ip": "nodousa.xalfax.online:25611",
@@ -35,10 +35,10 @@
       "required": true
     },
     {
-      "name": "hombrosafio-0.33.21.jar",
-      "sha1": "5f51a04255bbd3aac986d755f75a29bb7f430bef",
-      "size": 51233269,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/hombrosafio-0.33.21.jar?sha1=5f51a04255bbd3aac986d755f75a29bb7f430bef",
+      "name": "hombrosafio-0.33.22.jar",
+      "sha1": "47ec8e1b03e051523e6976b4c22fcb032a211cb7",
+      "size": 51237632,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/hombrosafio-0.33.22.jar?sha1=47ec8e1b03e051523e6976b4c22fcb032a211cb7",
       "required": true
     },
     {
