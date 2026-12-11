@@ -1,6 +1,6 @@
 {
   "pack_name": "Mega Pacto Hombro Pani Extremo 4",
-  "pack_version": "0.1.5-extremo4",
+  "pack_version": "0.1.6-extremo4",
   "game_version": "26.2",
   "loader_version": "0.19.5",
   "server_ip": "nodousa.xalfax.online:25611",
@@ -131,6 +131,34 @@
       "size": 1484601,
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/W8qSt5Gs/xaeroworldmap-fabric-26.2-1.47.2.jar",
       "required": true
+    },
+    {
+      "name": "fancymenu_fabric_3.10.0_MC_26.2.jar",
+      "sha1": "7d6d757b88ab5c33cc5760c9db1c06b9170380f2",
+      "size": 36731077,
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/FlnzO7Ks/fancymenu_fabric_3.10.0_MC_26.2.jar",
+      "required": true
+    },
+    {
+      "name": "konkrete_fabric_1.11.1_MC_26.2.jar",
+      "sha1": "5f7e89dc14016ae63a504780a1d2c2f50d1c0c7e",
+      "size": 764987,
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Ra1AWDOa/konkrete_fabric_1.11.1_MC_26.2.jar",
+      "required": true
+    },
+    {
+      "name": "melody_fabric_1.0.17_MC_26.2.jar",
+      "sha1": "73a6216fcdae3928bd387a26a68318be9db83841",
+      "size": 227497,
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/ItVQn1cW/melody_fabric_1.0.17_MC_26.2.jar",
+      "required": true
     }
-  ]
+  ],
+  "overlay": {
+    "name": "extremo4-menu-overlay.zip",
+    "sha1": "a5b701eab7659bed2faefb3d27c1b8bf8d04bd39",
+    "size": 6428519,
+    "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/extremo4-menu-overlay.zip?sha1=a5b701eab7659bed2faefb3d27c1b8bf8d04bd39",
+    "enable_resourcepack": "file/mega-pacto-hombro-pani-extremo-4.zip"
+  }
 }
