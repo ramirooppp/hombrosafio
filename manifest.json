@@ -1,107 +1,114 @@
 {
-  "pack_name": "Hombrosafio 4",
-  "pack_version": "0.33.22",
-  "game_version": "26.3",
+  "pack_name": "Mega Pacto Hombro Pani Extremo 4",
+  "pack_version": "0.1.5-extremo4",
+  "game_version": "26.2",
   "loader_version": "0.19.5",
   "server_ip": "nodousa.xalfax.online:25611",
   "java_version": "25",
   "mods": [
     {
-      "name": "CustomPlayerModels-Fabric-26.3-0.6.27e.jar",
-      "sha1": "6c14dd4e5ac0593c7bf3e405a70cfa50c4c514c7",
-      "size": 2840653,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/CustomPlayerModels-Fabric-26.3-0.6.27e.jar?sha1=6c14dd4e5ac0593c7bf3e405a70cfa50c4c514c7",
+      "name": "extremo3-adapted-0.1.5-fix.jar",
+      "sha1": "1354bb7bf2e3dc4e0b9d979db40f7d5fbf9c7ef6",
+      "size": 34874120,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/extremo3-adapted-0.1.5-fix.jar?sha1=1354bb7bf2e3dc4e0b9d979db40f7d5fbf9c7ef6",
       "required": true
     },
     {
-      "name": "fabric-api-0.161.0+26.3.jar",
-      "sha1": "53f9ee02c3702734d90520aa8c9719bf0e1c8d4f",
-      "size": 2620967,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/fabric-api-0.161.0+26.3.jar?sha1=53f9ee02c3702734d90520aa8c9719bf0e1c8d4f",
+      "name": "framework-fabric-26.2-0.13.26.jar",
+      "sha1": "e11e02bf58b3e8daa930f0936109198735fe92d4",
+      "size": 1804448,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/framework-fabric-26.2-0.13.26.jar?sha1=e11e02bf58b3e8daa930f0936109198735fe92d4",
       "required": true
     },
     {
-      "name": "ferritecore-9.0.0-fabric.jar",
-      "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
-      "size": 72677,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/ferritecore-9.0.0-fabric.jar?sha1=eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+      "name": "refurbished_furniture-fabric-26.2-1.0.25.jar",
+      "sha1": "e63ff20511263242e6999344bfb6dfa2b4c3a8dd",
+      "size": 7264418,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/refurbished_furniture-fabric-26.2-1.0.25.jar?sha1=e63ff20511263242e6999344bfb6dfa2b4c3a8dd",
       "required": true
     },
     {
-      "name": "geckolib-fabric-26.3-5.5.7.jar",
-      "sha1": "064ad66ea62bcf3fd0e89a719843b1a06c81925c",
-      "size": 1191230,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/geckolib-fabric-26.3-5.5.7.jar?sha1=064ad66ea62bcf3fd0e89a719843b1a06c81925c",
+      "name": "sergio-fabric-mc26.2-1.0.0.jar",
+      "sha1": "06e3342f4a6ae856627938324732e57d85faed7c",
+      "size": 150315,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/sergio-fabric-mc26.2-1.0.0.jar?sha1=06e3342f4a6ae856627938324732e57d85faed7c",
       "required": true
     },
     {
-      "name": "hombrosafio-0.33.22.jar",
-      "sha1": "47ec8e1b03e051523e6976b4c22fcb032a211cb7",
-      "size": 51237632,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/hombrosafio-0.33.22.jar?sha1=47ec8e1b03e051523e6976b4c22fcb032a211cb7",
+      "name": "waterframes-FABRIC-mc26.2-v3.0.0-alpha.2.jar",
+      "sha1": "d36a20ae7a4a69a8dfbaf2664a29704aba1462ee",
+      "size": 591600,
+      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/waterframes-FABRIC-mc26.2-v3.0.0-alpha.2.jar?sha1=d36a20ae7a4a69a8dfbaf2664a29704aba1462ee",
       "required": true
     },
     {
-      "name": "lithium-fabric-0.26.2+mc26.3.jar",
-      "sha1": "dd5a4ec2c68d7601d8bce9076f789c55a5f8bef3",
-      "size": 914543,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/lithium-fabric-0.26.2+mc26.3.jar?sha1=dd5a4ec2c68d7601d8bce9076f789c55a5f8bef3",
+      "name": "BrewinAndChewin-Fly-4.5.4-fly+26.2.jar",
+      "sha1": "a24e0c3b2ffd827850b3912d4748b540f41f4721",
+      "size": 1201722,
+      "url": "https://cdn.modrinth.com/data/WMnDGXW8/versions/4Kgm4nF1/BrewinAndChewin-Fly-4.5.4-fly%2B26.2.jar",
       "required": true
     },
     {
-      "name": "worldedit-mod-7.4.6-beta-02.jar",
-      "sha1": "7b10411d204e7a26c39af7654ae914ea830cd89b",
-      "size": 5166191,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/worldedit-mod-7.4.6-beta-02.jar?sha1=7b10411d204e7a26c39af7654ae914ea830cd89b",
+      "name": "CustomPlayerModels-Fabric-26.2-0.6.27c.jar",
+      "sha1": "bc2aabbc75f2350d2ca782637511ef9817972778",
+      "size": 2836608,
+      "url": "https://cdn.modrinth.com/data/h1E7sQNL/versions/klnLackF/CustomPlayerModels-Fabric-26.2-0.6.27c.jar",
       "required": true
     },
     {
-      "name": "voicechat-fabric-2.6.27+26.3.jar",
-      "sha1": "23442735927fe3839650196c0656eb82b0322d87",
-      "size": 5611159,
-      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/x9jLR94Q/voicechat-fabric-2.6.27%2B26.3.jar",
+      "name": "FarmersDelight-26.2-3.6.30+refabricated.jar",
+      "sha1": "834008079679c9b72617364c140c3be943d76506",
+      "size": 3471321,
+      "url": "https://cdn.modrinth.com/data/7vxePowz/versions/J6sAZl6u/FarmersDelight-26.2-3.6.30%2Brefabricated.jar",
       "required": true
     },
     {
-      "name": "explosive-enhancement-1.4.2-26.2.jar",
-      "sha1": "18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
-      "size": 118316,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/explosive-enhancement-1.4.2-26.2.jar?sha1=18214af634d37a211c5dd1c2d2136ee9cd2a7df7",
+      "name": "drinkbeer-refill-26.2-fabric-1.4.1+fabric.jar",
+      "sha1": "9a7309377b15f28c110424ded9e0c332825f6984",
+      "size": 1694951,
+      "url": "https://cdn.modrinth.com/data/RZwVw5iA/versions/b7weMVjK/drinkbeer-refill-26.2-fabric-1.4.1%2Bfabric.jar",
       "required": true
     },
     {
-      "name": "immersive-hotbar-1.3.0-26.3.jar",
-      "sha1": "fcaa80cae83babbcaa49c7176806358ebf6a5122",
-      "size": 195425,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/immersive-hotbar-1.3.0-26.3.jar?sha1=fcaa80cae83babbcaa49c7176806358ebf6a5122",
+      "name": "fabric-api-0.161.0+26.2.jar",
+      "sha1": "332da34ebb72171e603a0c538de17f4c54ea9e29",
+      "size": 2566123,
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar",
       "required": true
     },
     {
-      "name": "shatterlib-fabric-0.7.0-beta.4+26.3.jar",
-      "sha1": "0ae1e0a0b293e53413068bf6581fa3d9dfd5463e",
-      "size": 419760,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/shatterlib-fabric-0.7.0-beta.4+26.3.jar?sha1=0ae1e0a0b293e53413068bf6581fa3d9dfd5463e",
+      "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+      "size": 8142878,
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
       "required": true
     },
     {
-      "name": "immersiveui-fabric-26.3-0.3.7+26.3.jar",
-      "sha1": "c6c8fec12b19fa8bea3258dfd8ba3d5bf1ad4b3c",
-      "size": 210019,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/immersiveui-fabric-26.3-0.3.7+26.3.jar?sha1=c6c8fec12b19fa8bea3258dfd8ba3d5bf1ad4b3c",
+      "name": "geckolib-fabric-26.2-5.5.5.jar",
+      "sha1": "66bd0b658dadc9345d9b885641b4322e3686094c",
+      "size": 1185836,
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/7gaQHok7/geckolib-fabric-26.2-5.5.5.jar",
       "required": true
     },
     {
-      "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
-      "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
-      "size": 1125377,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar?sha1=e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+      "name": "jei-26.2-fabric-30.48.0.244.jar",
+      "sha1": "ab2c982647d1ac94770c235d10d6b10a4f98a3ed",
+      "size": 4767560,
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/j62WSkzi/jei-26.2-fabric-30.48.0.244.jar",
       "required": true
     },
     {
-      "name": "waterframes-FABRIC-mc26.3-v3.0.0-alpha.2.jar",
-      "sha1": "a7ac72209f1d95109b70a0bf4ce5d82b66804a79",
-      "size": 592221,
-      "url": "https://raw.githubusercontent.com/ramirooppp/hombrosafio/main/mods/waterframes-FABRIC-mc26.3-v3.0.0-alpha.2.jar?sha1=a7ac72209f1d95109b70a0bf4ce5d82b66804a79",
+      "name": "skinlayers3d-fabric-1.11.4-mc26.2.jar",
+      "sha1": "cf9125ed01ef2bb0b49c6e58f0d31a68630a3de3",
+      "size": 1892420,
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/w5Ondgft/skinlayers3d-fabric-1.11.4-mc26.2.jar",
+      "required": true
+    },
+    {
+      "name": "voicechat-fabric-2.6.22+26.2.jar",
+      "sha1": "f36fca7d4d091421e55f2a22d4e3cd0f462082b9",
+      "size": 5576838,
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/DKSq5wO6/voicechat-fabric-2.6.22%2B26.2.jar",
       "required": true
     },
     {
@@ -116,6 +123,13 @@
       "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
       "size": 152516392,
       "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "required": true
+    },
+    {
+      "name": "xaeroworldmap-fabric-26.2-1.47.2.jar",
+      "sha1": "259b747c39c61df1ad96f6c4caefa9934cb6aaa5",
+      "size": 1484601,
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/W8qSt5Gs/xaeroworldmap-fabric-26.2-1.47.2.jar",
       "required": true
     }
   ]
